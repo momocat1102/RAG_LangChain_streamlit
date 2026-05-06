@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Streamlit local secrets/config
+.streamlit/secrets.toml
+
+# Local runtime artifacts from legacy experiments
+data/tmp/
+data/vector_store/
+
+# Local ad-hoc test files
+demo_policy.txt
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

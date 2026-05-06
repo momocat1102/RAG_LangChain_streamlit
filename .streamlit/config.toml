@@ -1,0 +1,4 @@
+[server]
+# Raise Streamlit's own upload limit so the app can process large local files.
+# Unit: MB. Increase this if your local machine has enough memory and your files are larger.
+maxUploadSize = 2048
