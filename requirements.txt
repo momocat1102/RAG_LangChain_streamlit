@@ -1,10 +1,7 @@
-langchain
-streamlit
-unstructured
-unstructured[pdf]
-# openai
-chromadb
-# tiktoken
-sentence-transformers 
-langchain-community
-langchain-openai
+streamlit==1.57.0
+pandas==2.3.3
+pypdf==6.10.2
+python-docx==1.2.0
+pillow==12.2.0
+numpy==1.26.4
+sentence-transformers==5.4.1
